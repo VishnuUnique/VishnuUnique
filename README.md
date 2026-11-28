@@ -170,23 +170,7 @@ Currently strengthening my software engineering fundamentals through:
 
 ---
 
-## `06` — Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vishnuunique&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
-</p>
-
----
-
-## `07` — GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=vishnuunique&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=6" width="100%" alt="GitHub Trophies"/>
-</p>
-
----
-
-## `08` — Let's Connect
+## `06` — Let's Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vishnumadesh6">
